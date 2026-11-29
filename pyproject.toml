@@ -1,0 +1,59 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "robot-tokens-moveit2"
+version = "0.1.0"
+description = "Planner-cost adapter that weighs MoveIt 2 motion plans by robot-tokens cost."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Joshua Almeida" }]
+keywords = ["robots", "tokens", "moveit", "motion-planning"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Developers",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Scientific/Engineering",
+  "Typing :: Typed",
+]
+dependencies = [
+  "robot-tokens @ git+https://github.com/fitzyracing1/robot-tokens.git@main",
+]
+
+[project.urls]
+Homepage = "https://github.com/fitzyracing1/robot-tokens-moveit2"
+Repository = "https://github.com/fitzyracing1/robot-tokens-moveit2"
+Issues = "https://github.com/fitzyracing1/robot-tokens-moveit2/issues"
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "ruff", "build"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+robot_tokens_moveit2 = ["py.typed"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py39"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "S", "BLE"]
+ignore = ["UP006", "UP007", "UP035", "UP045"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S101", "S105", "S603", "S607"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
