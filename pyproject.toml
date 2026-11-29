@@ -26,7 +26,7 @@ classifiers = [
   "Typing :: Typed",
 ]
 dependencies = [
-  "robot-tokens @ git+https://github.com/fitzyracing1/robot-tokens.git@feat/initial",
+  "robot-tokens @ git+https://github.com/fitzyracing1/robot-tokens.git@main",
 ]
 
 [project.urls]

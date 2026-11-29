@@ -12,11 +12,10 @@ dataclasses, so CI does not need MoveIt or ROS.
 ## Install
 
 ```bash
-pip install git+https://github.com/fitzyracing1/robot-tokens-moveit2.git@feat/initial
+pip install git+https://github.com/fitzyracing1/robot-tokens-moveit2
 ```
 
-Until the implementation PR is merged, install from the `feat/initial` branch
-as shown. Depends on [robot-tokens](https://github.com/fitzyracing1/robot-tokens).
+Depends on [robot-tokens](https://github.com/fitzyracing1/robot-tokens) from that repo's `main` branch.
 
 ## Usage
 
